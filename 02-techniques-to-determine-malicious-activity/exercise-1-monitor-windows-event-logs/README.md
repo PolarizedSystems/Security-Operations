@@ -139,7 +139,6 @@ To confirm the auditing actually works, I generated real failed-logon events fro
 > | `StartTime=((Get-Date).AddDays(-1))` | Only the last 24 hours |
 > | `Out-GridView` | Displays the results in a sortable, filterable grid window |
 >
-> Filtering with a hashtable is deliberate: on a busy Domain Controller the Security log holds hundreds of thousands of events, and filtering *as the log is read* is far faster than pulling everything and filtering afterward.
 
 2. Save the script as **Monitor-FailedLogons.ps1** in the Documents folder (**File → Save As**).
 
