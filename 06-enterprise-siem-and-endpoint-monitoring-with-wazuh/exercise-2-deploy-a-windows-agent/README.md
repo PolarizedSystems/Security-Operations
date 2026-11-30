@@ -33,7 +33,6 @@ This establishes centralized security monitoring and enables the Windows endpoin
 
    ![Generated install command](screenshots/exercise-2/e2-03-generated-install-command.png)
 
-> **A cleaner path than the "copy into a text file" method.** The straightforward way to move this generated command to the endpoint is to simply open the Wazuh dashboard *in a browser on the Windows machine itself*, generate the command there, and paste it straight into PowerShell — no intermediate files or SSH hops needed. The command itself is self-contained: its `Invoke-WebRequest` downloads the agent `.msi` directly from the Wazuh package repository, so nothing is manually transferred between machines.
 
 ---
 
