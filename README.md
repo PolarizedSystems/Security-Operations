@@ -27,7 +27,7 @@ After completing these exercises, you should be able to:
 
 | # | Project | What I Did | Key Tools / Sources |
 |---|---------|------------|---------------------|
-| 01 | [Threat Intelligence & Threat Gathering](01-threat-intelligence-and-threat-gathering/README.md) | Performed passive OSINT reconnaissance, gathered threat intelligence, hunted logon events and mapped activity to MITRE ATT&CK, with domain firewall logging | OSINT · MITRE ATT&CK · Windows Event Logs · pfSense |
+| 01 | [Threat Intelligence & Threat Gathering](01-threat-intelligence-and-threat-gathering/README.md) | Performed passive OSINT reconnaissance, gathered threat intelligence, anaylze logon events and mapped activity to MITRE ATT&CK, with domain firewall logging | OSINT · MITRE ATT&CK · Windows Event Logs · pfSense |
 | 02 | [Techniques to Determine Malicious Activity](02-techniques-to-determine-malicious-activity/README.md) | Hunted Windows event logs with PowerShell and monitored Linux logins, validated with simulated brute-force attacks | PowerShell · Windows Event Logs · Linux auth logs |
 | 03 | [Identifying & Analyzing Malicious Activity](03-identifying-and-analyzing-malicious-activity/README.md) | Monitored resource utilization on Windows and Linux and detected Active Directory privilege escalation (Events 4728/4737) | Process Explorer · Event Viewer · Top · Htop · Active Directory |
 | 04 | [Tools for Identifying Malicious Activity](04-tools-for-identifying-malicious-activity/README.md) | Captured live network traffic with Wireshark and tcpdump and validated domains and IPs against threat-intelligence services | Wireshark · tcpdump · WHOIS · AbuseIPDB · VirusTotal |
