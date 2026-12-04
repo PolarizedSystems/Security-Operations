@@ -4,7 +4,7 @@
 
 ## Overview
 
-Security Operations focuses on the continuous **monitoring, detection, investigation**, and **response** to potential threats across computer network systems. Effective security operations require centralized visibility, endpoint monitoring, network traffic analysis, and the ability to distinguish legitimate activity from abnormal activity.
+Security Operations focuses on the continuous **monitoring, detection, investigation**, and **response** to potential threats across computer systems. Effective security operations require centralized visibility, endpoint monitoring, network traffic analysis, and the ability to distinguish legitimate activity from abnormal activity.
 
 Polarized Systems is a virtualized network & security environment designed to demonstrate these capabilities through hands-on labs.
 
