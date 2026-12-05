@@ -6,7 +6,7 @@
 
 ## Overview
 
-As a Information Systems Specialist, monitoring and analyzing network traffic is essential for identifying suspicious activity, detecting potential security threats, and maintaining visibility across your network.
+As an Network & Security Specialist, monitoring and analyzing network traffic is essential for identifying suspicious activity, detecting potential security threats, and maintaining visibility across your network.
 
 This exercise demonstrates the use of Wireshark and Tcpdump to capture and examine network traffic. This tools provide practical hands-on with network monitoring and packet analysis techniques.
 
