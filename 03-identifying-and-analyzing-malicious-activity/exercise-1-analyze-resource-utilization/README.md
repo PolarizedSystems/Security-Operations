@@ -42,7 +42,7 @@ Process Explorer is a free Microsoft Sysinternals tool and the professional upgr
 
 5. Open **View → System Information → Summary** for an at-a-glance dashboard of CPU, commit, physical memory, I/O, network and disk.
 
-   > **Analyst note — NetBIOS name:** the **Host** field here reads `CORP-WIN-SVR-00`, while the server's actual name is `corp-win-svr-001`. The full name is 16 characters, but a legacy **NetBIOS** computer name is capped at **15**, so Windows truncates the last character. DNS and Active Directory use the full `corp-win-svr-001`; only the legacy NetBIOS label is shortened. It's a good reminder to keep hostnames at 15 characters or fewer to avoid this mismatch in production.
+   >
 
    ![System Information summary](screenshots/exercise-1/e1-05-system-information-summary.png)
 
