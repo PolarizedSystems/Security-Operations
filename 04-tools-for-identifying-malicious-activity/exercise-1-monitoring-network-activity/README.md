@@ -176,7 +176,7 @@ With the view tuned, display filters narrow a noisy capture down to exactly the 
 
 ## Task 4 – Capture from the Command Line with tcpdump
 
-Wireshark is a GUI (graffical user interface) tool; production Linux servers may not have a GUI, so analysts will need to user a tool such as **tcpdump** over SSH an connection.
+Wireshark is a GUI (graphical user interface) tool; production Linux servers may not have a GUI, so analysts will need to user a tool such as **tcpdump** over SSH an connection.
 
 28. Confirm the host with `hostnamectl` — the Kali analysis box.
 
