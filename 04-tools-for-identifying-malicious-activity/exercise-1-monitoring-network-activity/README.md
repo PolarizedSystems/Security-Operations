@@ -59,7 +59,7 @@ This exercise demonstrates the use of Wireshark and Tcpdump to capture and exami
 
 ## Task 2 – Customize Wireshark for Threat Hunting
 
-The default columns show the destination IP but not the destination **port**, and the timestamp format is awkward. Both are worth fixing before you hunt.
+The default columns show the destination IP but not the destination **port**, and the timestamp format is awkward. Both are worth fixing before we begin.
 
 7. Right-click the **No.** column header and choose **Column Preferences**.
 
