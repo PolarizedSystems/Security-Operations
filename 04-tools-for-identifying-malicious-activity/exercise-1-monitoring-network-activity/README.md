@@ -148,7 +148,7 @@ With the view tuned, display filters narrow a noisy capture down to exactly the 
     ```
 
     > ### Match the filter to your own network
-    > A filter only returns results if it matches addresses that are actually on the wire. The CIDR here, `192.168.40.0/24`, is the Polarized Systems SOC subnet; filtering for a subnet the lab environment doesn't use returns nothing. Always build filters around your real addressing — the server subnet (`192.168.20.0/24`), the workstation subnet (`192.168.30.0/24`) or the SOC subnet (`192.168.40.0/24`) — not a textbook example.
+
 
     ![Filter subnet](screenshots/exercise-1/e1-22-filter-subnet.png)
 
