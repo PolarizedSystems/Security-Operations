@@ -6,7 +6,7 @@
 
 ## Overview
 
-Maintaining visibility across the many endpoints within our networking enfrastructure is vital for identifying suspicious activity and potential security threats.
+Maintaining visibility across the many endpoints within our networking infrastructure is vital for identifying suspicious activity and potential security threats.
 Wazuh agents provide this visibility by collecting security events, system logs, file integrity changes, and authentication activity, then forwarding the information to a centralized SIEM platform for analysis.
 
 In this exercise, the Wazuh agent is deployed on a Windows endpoint within the Polarized Systems SOC environment.
