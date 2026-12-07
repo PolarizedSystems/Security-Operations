@@ -6,7 +6,7 @@
 
 ## Overview
 
-Identifying malicious activity comes down to two questions: *what is actually crossing our network,* and *can we trust the domains and addresses our systems are talking to?* This lab builds hands-on skill with the core tools that answer both. I captured and analyzed live network traffic with Wireshark and tcpdump, then validated domains and IP addresses against public threat-intelligence services.
+Identifying malicious activity comes down to two questions: *what is actually crossing our network,* and *can we trust the domains and addresses our systems are talking to?* This lab builds hands-on skill with the core tools that answer both. Here we capture and analyze live network traffic with Wireshark and tcpdump, then validate domains and IP addresses against public threat-intelligence services.
 
 ### Learning Outcomes
 ---
