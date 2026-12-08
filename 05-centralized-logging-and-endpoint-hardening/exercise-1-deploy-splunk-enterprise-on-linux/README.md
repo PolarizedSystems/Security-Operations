@@ -363,7 +363,7 @@ For the indexer to accept forwarded data it must be told to listen for it.
 
 ---
 
-> **Centralized log collection provides a reliable way to monitor security activity across Windows endpoints. By forwarding security, system, and application logs to a dedicated collector, security teams can investigate failed logins, privilege escalation, and suspicious activity without accessing each machine individually.**
+> **Centralized log collection provides a reliable way to monitor security activity across a companies' endpoints. By forwarding security, system, and application logs to a dedicated collector, security teams can investigate failed logins, privilege escalation, and suspicious activity without accessing each machine individually.**
 
 ---
 
