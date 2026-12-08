@@ -85,7 +85,7 @@ Before installing anything, confirm you are on the right host, the OS is what yo
 
    ![Splunk download page](screenshots/exercise-1/e1-09-splunk-download-page.png)
 
-10. Select the **Linux** `.tgz`/`.rpm` package and copy the direct download (`wget`) link so the server can pull it itself — no file shuffling between machines.
+10. Select the **Linux** `.tgz`/`.rpm` package and copy the direct download (`wget`) link so the server can pull it itself.
 
     ![Choose the Linux package](screenshots/exercise-1/e1-10-choose-linux-package.png)
 
