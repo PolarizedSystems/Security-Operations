@@ -8,7 +8,7 @@
 
 ### Overview
 
-**Centralized log collection** is essential for identifying suspicious activity and monitoring security events; a very powerful security solution that helps organizations support investigations across their computer networks.
+**Centralized log collection** is essential for identifying suspicious activity and monitoring security events; a very powerful security solution that helps organizations support investigations across their computer systems.
 
 In this exercise, **Splunk Enterprise** is deployed on a **Rocky Linux** server within the Polarized Systems SOC environment to establish a centralized logging platform. The **Splunk Universal Forwarder** is installed on a Windows endpoint (`corp-wks-001`) to collect and transmit Windows event logs to the Splunk Enterprise server.
 
