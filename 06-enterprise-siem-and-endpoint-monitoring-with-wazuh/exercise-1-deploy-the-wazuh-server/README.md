@@ -11,7 +11,7 @@
 
 ### Introduction
 
-A **Security Information and Event Management (SIEM)** system is a centralized security platform that enables organizations to collect, analyze, and monitor security events across computer networks. 
+A **Security Information and Event Management (SIEM)** system is a centralized security platform that enables organizations to collect, analyze, and monitor security events across computer systems. 
 A core capability of SIEM technology is **event correlation**, which identifies patterns across multiple systems that may indicate malicious activity. SIEMS platforms can also integrate threat intelligence, generate automated alerts, and support security investigations and incident response.
 
 SIEMS solutions play a critical role in modern **IT Infrastructures** by providing three essential capabilities:
